@@ -1,0 +1,12 @@
+-> find programs/problems in java and add them to the project
+-> put programs/problems in categories
+-> be able to run more programs/problems according to some input. multithreading ?
+    { 1. make category of programs/problems
+      2. make switch in main , 1 switch with what category , 2 switch with what program/problem
+    }
+
+~am ramas la queue
+
+
+QUSTIONS:
+->how debug works
