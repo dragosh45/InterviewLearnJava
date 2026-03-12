@@ -3,6 +3,11 @@ package intManipulation;
 // A, if A[0] + A[1] + … + A[idx – 1] is equal to A[idx + 1] + A[idx + 2] + … + A[n – 1].
 //System.out.println(intManipulation.SumEquilibrium.checkEq());
 
+import java.util.Stack;
+
+
+
+
 public class SumEquilibrium {
     public static int checkEq() {
         int[] array = new int[]{1, 8, 3, 7, 10, 2};
